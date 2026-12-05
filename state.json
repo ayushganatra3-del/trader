@@ -1332,7 +1332,7 @@
    "name": "MACD cross \u00b7 1h",
    "created_at": "2026-09-24T21:15:39.937014Z",
    "capital_gbp": 100.0,
-   "cash_gbp": 14.077230403603341,
+   "cash_gbp": 39.43966747520345,
    "positions": {
     "SQQQ": {
      "units": 0.3319460927443795,
@@ -1340,48 +1340,32 @@
      "opened_at": "2026-12-04T14:35:05.000124Z",
      "entry_price": 43.095001220703125,
      "realised_gbp": 0.0
-    },
-    "XRP-USD": {
-     "units": 23.428825947367486,
-     "cost_gbp": 13.349132069768713,
-     "opened_at": "2026-12-05T07:00:05.000169Z",
-     "entry_price": 0.7415,
-     "realised_gbp": 0.0036150763665916408
-    },
-    "BTC-USD": {
-     "units": 0.000387945795756598,
-     "cost_gbp": 12.847467676774603,
-     "opened_at": "2026-12-05T15:00:05.000135Z",
-     "entry_price": 42884.46,
-     "realised_gbp": 0.0
     }
    },
-   "realised_gbp": -48.70550230107281,
-   "fees_gbp": 20.25621104107507,
-   "closed_trades": 556,
+   "realised_gbp": -49.53966497601602,
+   "fees_gbp": 20.332527301069852,
+   "closed_trades": 558,
    "wins": 122,
-   "losses": 434,
+   "losses": 436,
    "gross_win_gbp": 29.85131003817336,
-   "gross_loss_gbp": 78.56042741561278,
+   "gross_loss_gbp": 79.39097501418941,
    "peak_equity_gbp": 100.74906863555756,
-   "max_drawdown_pct": -49.327,
+   "max_drawdown_pct": -49.504,
    "day": "2026-12-05",
    "day_start_equity_gbp": 54.22388779735103,
-   "halted_day": "2026-12-03",
+   "halted_day": "2026-12-05",
    "disabled": false,
    "disabled_reason": null,
-   "equity_gbp": 51.17209120603239,
+   "equity_gbp": 50.873956409737204,
    "last_marks": {
-    "SQQQ": 34.44622239713759,
-    "XRP-USD": 0.551262724878729,
-    "BTC-USD": 32852.87165075113
+    "SQQQ": 34.44622239713759
    },
-   "halt_reason": null,
+   "halt_reason": "Daily loss limit (6%) hit; paused until tomorrow (UTC)",
    "week": "2026-W49",
    "week_start_equity_gbp": 58.78120322055958,
    "month": "2026-12",
    "month_start_equity_gbp": 58.8408502383281,
-   "loss_streak": 19
+   "loss_streak": 21
   },
   "MACD zero-line \u00b7 1h": {
    "name": "MACD zero-line \u00b7 1h",
@@ -2296,9 +2280,9 @@
    "halted_day": "2026-12-04",
    "disabled": false,
    "disabled_reason": null,
-   "equity_gbp": 74.73567609380325,
+   "equity_gbp": 74.41290014934792,
    "last_marks": {
-    "ETH-USD": 1004.8687960931871
+    "ETH-USD": 987.5917911402839
    },
    "halt_reason": null,
    "week": "2026-W49",
@@ -2349,11 +2333,11 @@
    "halted_day": "2026-12-04",
    "disabled": false,
    "disabled_reason": null,
-   "equity_gbp": 59.60748462167341,
+   "equity_gbp": 59.44162639588657,
    "last_marks": {
-    "SOL-USD": 42.33020197462642,
-    "BTC-USD": 32852.87165075113,
-    "DOGE-USD": 0.033091161892860016
+    "SOL-USD": 41.521785967471864,
+    "BTC-USD": 32459.504120869784,
+    "DOGE-USD": 0.03236743708645498
    },
    "halt_reason": null,
    "week": "2026-W49",
@@ -2455,10 +2439,10 @@
    "halted_day": "2026-12-04",
    "disabled": false,
    "disabled_reason": null,
-   "equity_gbp": 51.5986481436955,
+   "equity_gbp": 51.18428783044164,
    "last_marks": {
-    "XRP-USD": 0.551262724878729,
-    "SOL-USD": 42.33020197462642
+    "XRP-USD": 0.5443334448174042,
+    "SOL-USD": 41.521785967471864
    },
    "halt_reason": null,
    "week": "2026-W49",
@@ -3517,17 +3501,17 @@
   }
  },
  "kronos": {},
- "last_history_at": "2026-12-05T15:27:05.000159Z",
- "ticks": 85453,
+ "last_history_at": "2026-12-05T16:00:05.000110Z",
+ "ticks": 85481,
  "broker": null,
  "last_tick": {
-  "at": "2026-12-05T15:35:05.000116Z",
-  "seconds": 57.34,
+  "at": "2026-12-05T16:05:05.000167Z",
+  "seconds": 34.53,
   "data_errors": {
-   "NTZ": "yfinance: $NTZ: possibly delisted; no price data found  (5m 2026-10-07 15:35:05.000116+00:00 -> 2026-12-05 15:45:05.000116+00:00); yahoo: cooling down after a rate limit"
+   "NTZ": "yfinance: $NTZ: possibly delisted; no price data found  (5m 2026-10-07 16:05:05.000167+00:00 -> 2026-12-05 16:15:05.000167+00:00); yahoo: cooling down after a rate limit"
   },
   "new_trades": 0,
-  "latest_bar": "2026-12-05T15:30:00Z",
+  "latest_bar": "2026-12-05T16:00:00Z",
   "tradable": [
    "BTC-USD",
    "DOGE-USD",
@@ -3544,7 +3528,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: SEC refused the request (HTTP 403): set the repository variable SEC_USER_AGENT to 'Your Name your@email.com'",
     "stale": false,
     "kind": "copy",
@@ -3556,7 +3540,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: SEC refused the request (HTTP 403): set the repository variable SEC_USER_AGENT to 'Your Name your@email.com'",
     "stale": false,
     "kind": "copy",
@@ -3568,7 +3552,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: SEC refused the request (HTTP 403): set the repository variable SEC_USER_AGENT to 'Your Name your@email.com'",
     "stale": false,
     "kind": "copy",
@@ -3580,7 +3564,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: SEC refused the request (HTTP 403): set the repository variable SEC_USER_AGENT to 'Your Name your@email.com'",
     "stale": false,
     "kind": "copy",
@@ -3592,7 +3576,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: SEC refused the request (HTTP 403): set the repository variable SEC_USER_AGENT to 'Your Name your@email.com'",
     "stale": false,
     "kind": "copy",
@@ -3604,7 +3588,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: SEC refused the request (HTTP 403): set the repository variable SEC_USER_AGENT to 'Your Name your@email.com'",
     "stale": false,
     "kind": "copy",
@@ -4164,7 +4148,7 @@
      ]
     ],
     "as_of": "2026-12-04",
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": null,
     "stale": false,
     "kind": "copy",
@@ -4176,7 +4160,7 @@
     "source": "",
     "schedule": [],
     "as_of": null,
-    "updated_at": "2026-12-05T14:40:05.000134+00:00",
+    "updated_at": "2026-12-05T15:40:05.000174+00:00",
     "error": "Refresh failed: GET https://ai4trade.ai/api/leaderboard/position-pnl: <urlopen error timed out>",
     "stale": false,
     "kind": "copy",
@@ -4185,14 +4169,14 @@
   },
   "cusips": {},
   "attempts": {
-   "Copy: Buffett (Berkshire) 13F": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: Burry (Scion) 13F": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: Ackman (Pershing Square) 13F": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: Druckenmiller (Duquesne) 13F": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: Tepper (Appaloosa) 13F": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: Cathie Wood (ARK) 13F": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: Insider buying": "2026-12-05T14:40:05.000134+00:00",
-   "Copy: AI-Trader top agents": "2026-12-05T14:40:05.000134+00:00"
+   "Copy: Buffett (Berkshire) 13F": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: Burry (Scion) 13F": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: Ackman (Pershing Square) 13F": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: Druckenmiller (Duquesne) 13F": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: Tepper (Appaloosa) 13F": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: Cathie Wood (ARK) 13F": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: Insider buying": "2026-12-05T15:40:05.000174+00:00",
+   "Copy: AI-Trader top agents": "2026-12-05T15:40:05.000174+00:00"
   }
  },
  "regime": {
@@ -4222,55 +4206,55 @@
   "model": "typesafe/jev-1.13",
   "spend": {
    "day": "2026-12-05",
-   "usd": 0.168242,
-   "calls": 2403,
-   "decisions": 12015
+   "usd": 0.174143,
+   "calls": 2487,
+   "decisions": 12435
   },
   "data_errors": {},
   "budget_spent": false,
   "Bizzy": {
-   "at": "2026-12-05T15:35:05.000116Z",
+   "at": "2026-12-05T16:05:05.000167Z",
    "decisions": {
     "BTC-USD": [
-     "hold",
-     0.126,
+     "sell",
+     0.074,
      ""
     ],
     "DOGE-USD": [
      "sell",
-     0.045,
+     0.075,
      ""
     ],
     "ETH-USD": [
      "sell",
-     0.099,
+     0.029,
      ""
     ],
     "SOL-USD": [
      "sell",
-     0.105,
+     0.02,
      ""
     ],
     "XRP-USD": [
-     "hold",
-     0.06,
+     "sell",
+     0.13,
      ""
     ]
    },
    "counts": {
     "buy": 0,
-    "hold": 2,
-    "sell": 3
+    "hold": 0,
+    "sell": 5
    },
    "targets": {},
    "error": null
   },
   "Breezy": {
-   "at": "2026-12-05T15:35:05.000116Z",
+   "at": "2026-12-05T16:05:05.000167Z",
    "decisions": {
     "BTC-USD": [
      "hold",
-     0.001,
+     0.0,
      ""
     ],
     "DOGE-USD": [
@@ -4303,31 +4287,31 @@
    "error": null
   },
   "Boozy": {
-   "at": "2026-12-05T15:35:05.000116Z",
+   "at": "2026-12-05T16:05:05.000167Z",
    "decisions": {
     "BTC-USD": [
      "hold",
-     0.345,
+     0.312,
      ""
     ],
     "DOGE-USD": [
      "hold",
-     0.25,
+     0.214,
      ""
     ],
     "ETH-USD": [
      "hold",
-     0.432,
+     0.362,
      ""
     ],
     "SOL-USD": [
      "hold",
-     0.292,
+     0.22,
      ""
     ],
     "XRP-USD": [
      "hold",
-     0.197,
+     0.159,
      ""
     ]
    },
@@ -4343,29 +4327,29 @@
    "Bizzy": {
     "probs": {
      "BTC-USD": [
-      0.1256,
-      0.4322,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.0738,
+      0.47,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "DOGE-USD": [
-      0.0454,
-      0.6603,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.075,
+      0.6168,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "ETH-USD": [
-      0.0988,
-      0.5353,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.0286,
+      0.6305,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "SOL-USD": [
-      0.1049,
-      0.5873,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.0204,
+      0.7093,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "XRP-USD": [
-      0.0599,
-      0.4557,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.1297,
+      0.5463,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "AAPL": [
       0.4302,
@@ -4503,29 +4487,29 @@
    "Breezy": {
     "probs": {
      "BTC-USD": [
-      0.0008,
-      0.1538,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.0001,
+      0.164,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "DOGE-USD": [
       0.0,
-      0.2985,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.2955,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "ETH-USD": [
       0.0001,
-      0.192,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.2408,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "SOL-USD": [
       0.0001,
-      0.3222,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.3714,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "XRP-USD": [
       0.0001,
-      0.2062,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.2257,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "AAPL": [
       0.0319,
@@ -4663,29 +4647,29 @@
    "Boozy": {
     "probs": {
      "BTC-USD": [
-      0.3447,
-      0.2118,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.3116,
+      0.2371,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "DOGE-USD": [
-      0.2497,
-      0.2878,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.214,
+      0.2876,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "ETH-USD": [
-      0.4322,
-      0.2205,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.3616,
+      0.2807,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "SOL-USD": [
-      0.2925,
-      0.2604,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.2202,
+      0.3215,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "XRP-USD": [
-      0.1969,
-      0.2967,
-      "2026-12-05T15:35:05.000116+00:00"
+      0.1588,
+      0.3069,
+      "2026-12-05T16:05:05.000167+00:00"
      ],
      "AAPL": [
       0.0527,
