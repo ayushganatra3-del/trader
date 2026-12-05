@@ -1,6 +1,6 @@
 # Trading agent — live leaderboard
 
-Mode: **paper** · started 2026-09-24T19:49:18.203581Z · updated 2026-12-05T05:05:05.000098+00:00 · 84920 ticks
+Mode: **paper** · started 2026-09-24T19:49:18.203581Z · updated 2026-12-05T05:09:05.000153+00:00 · 84923 ticks
 
 > Paper money unless the broker mode says otherwise. Backtests use the last ~60 days of 5-minute bars with modelled costs; past results do not predict future returns, and most day-trading strategies lose money after costs.
 
@@ -29,13 +29,13 @@ Best bullish scores: TSLA 6.3, LABU 5.0, PLTR 4.6, SQQQ 4.4, IWM 4.2, AAPL 2.4
 
 ### AI bees (Jev: typesafe/jev-1.13)
 
-Today: 4020 decisions in 804 calls, $0.0563 spent.
+Today: 4065 decisions in 813 calls, $0.0570 spent.
 
 | Bee | Last decided (UTC) | Buy / hold / sell | Holding | Problem |
 |---|---|---|---|---|
-| Bizzy | 2026-12-05T05:05 | 0 / 5 / 0 | cash |  |
-| Breezy | 2026-12-05T05:05 | 0 / 5 / 0 | cash |  |
-| Boozy | 2026-12-05T05:05 | 5 / 0 / 0 | ETH-USD 66% |  |
+| Bizzy | 2026-12-05T05:09 | 3 / 2 / 0 | XRP-USD 17% |  |
+| Breezy | 2026-12-05T05:09 | 0 / 5 / 0 | cash |  |
+| Boozy | 2026-12-05T05:09 | 4 / 1 / 0 | ETH-USD 71% |  |
 
 ### Today's picks (walk-forward)
 
@@ -126,7 +126,7 @@ Today: 4020 decisions in 804 calls, $0.0563 spent.
 | 73 | ROC + volume ⛔ | momentum | 50.11 | -49.89 | 880 | 21.7 | -78.18 | -21.20 | -78.23 | 1634 |
 | 74 | VWAP momentum · 1h ⛔ | momentum | 50.11 | -49.89 | 1243 | 23.1 | -60.86 | -12.09 | -61.02 | 1158 |
 | 75 | Parabolic SAR ⛔ | trend | 50.11 | -49.89 | 673 | 14.4 | -96.87 | -45.92 | -96.89 | 3119 |
-| 76 | Agent (ML meta-label) ⛔ | meta | 50.06 | -49.94 | 2210 | 25.3 | -30.19 | -3.58 | -34.40 | 247 |
+| 76 | Agent (ML meta-label) ⛔ | meta | 50.06 | -49.94 | 2210 | 25.3 | -26.89 | -2.91 | -32.63 | 246 |
 | 77 | CCI reversion ⛔ | reversion | 50.01 | -49.99 | 719 | 16.8 | -99.23 | -55.57 | -99.25 | 5112 |
 | 78 | AI bee: Boozy ⛔ | ai | 49.97 | -50.03 | 347 | 5.8 | — | — | — | — |
 | 79 | Squeeze breakout ⛔ | breakout | 49.93 | -50.07 | 610 | 14.1 | -68.79 | -20.70 | -68.87 | 1181 |
@@ -195,7 +195,7 @@ Today: 4020 decisions in 804 calls, $0.0563 spent.
 
 ## Data problems on the last tick
 
-- AXIA: yfinance: $AXIA: possibly delisted; no price data found  (5m 2026-10-07 05:05:05.000098+00:00 -> 2026-12-05 05:15:05.000098+00:00); yahoo: cooling down after a rate limit
-- NTZ: yfinance: $NTZ: possibly delisted; no price data found  (5m 2026-10-07 05:05:05.000098+00:00 -> 2026-12-05 05:15:05.000098+00:00); yahoo: cooling down after a rate limit
+- AXIA: yfinance: $AXIA: possibly delisted; no price data found  (5m 2026-10-07 05:09:05.000153+00:00 -> 2026-12-05 05:19:05.000153+00:00); yahoo: cooling down after a rate limit
+- NTZ: yfinance: $NTZ: possibly delisted; no price data found  (5m 2026-10-07 05:09:05.000153+00:00 -> 2026-12-05 05:19:05.000153+00:00); yahoo: cooling down after a rate limit
 
 Open `dashboard.html` (download it or use a raw HTML viewer) for charts.
