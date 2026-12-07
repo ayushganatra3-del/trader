@@ -1,6 +1,6 @@
 # Trading agent — live leaderboard
 
-Mode: **paper** · started 2026-09-24T19:49:18.203581Z · updated 2026-12-07T08:35:05.000130+00:00 · 87589 ticks
+Mode: **paper** · started 2026-09-24T19:49:18.203581Z · updated 2026-12-07T09:05:05.000140+00:00 · 87618 ticks
 
 > Paper money unless the broker mode says otherwise. Backtests use the last ~60 days of 5-minute bars with modelled costs; past results do not predict future returns, and most day-trading strategies lose money after costs.
 
@@ -71,87 +71,93 @@ Today: 4020 decisions in 804 calls, $0.0561 spent.
 | 18 | Day trade: Last half hour · TQQQ/SQQQ | daytrade | 88.47 | -11.53 | 31 | 16.1 | -10.91 | -7.76 | -11.53 | 21 |
 | 19 | Trend pullback · 1h | trend | 87.32 | -12.68 | 128 | 22.7 | -5.46 | -4.04 | -7.21 | 20 |
 | 20 | Timing: Nasdaq FTD · TQQQ | daily | 87.28 | -12.72 | 2 | 0.0 | -17.53 | -4.69 | -20.94 | 2 |
-| 21 | Squeeze breakout · 1h | breakout | 83.62 | -16.38 | 89 | 19.1 | -11.51 | -3.93 | -15.17 | 60 |
+| 21 | Squeeze breakout · 1h | breakout | 83.79 | -16.20 | 89 | 19.1 | -11.43 | -3.86 | -15.17 | 60 |
 | 22 | Daily: Connors RSI(2) · 3x ETFs | daily | 83.13 | -16.87 | 10 | 40.0 | -15.09 | -0.99 | -26.65 | 5 |
 | 23 | Daily: Bullish score | daily | 83.13 | -16.88 | 24 | 20.8 | -18.23 | -4.18 | -19.08 | 21 |
 | 24 | Opening range 15m | breakout | 80.36 | -19.64 | 714 | 34.0 | -12.67 | -3.39 | -19.41 | 692 |
 | 25 | Agent (aggressive) | meta | 78.79 | -21.21 | 133 | 36.8 | -15.08 | -3.61 | -18.91 | 94 |
 | 26 | Max aggression: 5-day momentum | meta | 78.03 | -21.97 | 30 | 40.0 | -49.12 | -1.89 | -67.33 | 21 |
 | 27 | Agent | meta | 76.44 | -23.57 | 294 | 37.4 | -22.78 | -4.84 | -25.44 | 209 |
-| 28 | Parabolic SAR · 1h | trend | 75.43 | -24.57 | 252 | 30.6 | -24.76 | -5.18 | -26.04 | 182 |
-| 29 | VWAP reversion · 1h | reversion | 75.41 | -24.59 | 207 | 39.1 | -24.20 | -4.37 | -26.25 | 155 |
+| 28 | Parabolic SAR · 1h | trend | 75.43 | -24.57 | 252 | 30.6 | -24.68 | -5.16 | -26.04 | 183 |
+| 29 | VWAP reversion · 1h | reversion | 75.41 | -24.59 | 207 | 39.1 | -24.40 | -4.42 | -26.27 | 155 |
 | 30 | Connors RSI(2) · 1h | reversion | 74.27 | -25.73 | 269 | 39.4 | -15.83 | -7.08 | -16.17 | 73 |
 | 31 | Max aggression: 1-day momentum | meta | 74.24 | -25.76 | 38 | 28.9 | -51.89 | -2.92 | -63.62 | 35 |
-| 32 | Keltner breakout · 1h | breakout | 73.99 | -26.01 | 164 | 25.0 | -24.32 | -5.42 | -25.65 | 136 |
-| 33 | ADX DI cross · 1h | trend | 73.88 | -26.12 | 302 | 21.2 | -35.34 | -5.86 | -39.16 | 292 |
+| 32 | Keltner breakout · 1h | breakout | 73.97 | -26.03 | 164 | 25.0 | -24.35 | -5.43 | -25.65 | 139 |
+| 33 | ADX DI cross · 1h | trend | 73.90 | -26.10 | 302 | 21.2 | -35.32 | -5.85 | -39.16 | 292 |
 | 34 | Volume breakout · 1h | breakout | 73.72 | -26.28 | 226 | 34.1 | -18.35 | -8.12 | -19.91 | 58 |
 | 35 | Ichimoku · 1h | trend | 73.37 | -26.63 | 129 | 15.5 | -24.11 | -5.86 | -24.75 | 89 |
 | 36 | Copy: Cathie Wood (ARKK) | copy | 73.25 | -26.75 | 3 | 0.0 | -21.24 | -2.59 | -33.66 | 1 |
-| 37 | Donchian 55/20 · 1h | breakout | 72.60 | -27.40 | 107 | 13.1 | -30.41 | -7.61 | -30.88 | 80 |
+| 37 | Donchian 55/20 · 1h | breakout | 72.65 | -27.35 | 107 | 13.1 | -30.36 | -7.59 | -30.88 | 82 |
 | 38 | Daily: Momentum burst | daily | 71.98 | -28.02 | 32 | 18.8 | -30.75 | -4.15 | -35.32 | 29 |
-| 39 | Supertrend · 1h | trend | 67.86 | -32.14 | 247 | 21.1 | -35.22 | -5.91 | -37.52 | 212 |
-| 40 | Bollinger breakout · 1h | breakout | 67.55 | -32.45 | 237 | 24.9 | -30.17 | -7.04 | -33.43 | 189 |
-| 41 | Donchian 20/10 · 1h | breakout | 64.38 | -35.62 | 210 | 18.6 | -34.77 | -6.52 | -38.10 | 184 |
-| 42 | OBV trend · 1h | momentum | 64.34 | -35.66 | 374 | 19.3 | -34.91 | -7.86 | -36.45 | 189 |
-| 43 | MACD zero-line · 1h | trend | 63.91 | -36.09 | 226 | 21.2 | -32.46 | -7.52 | -34.51 | 186 |
-| 44 | RSI momentum · 1h | momentum | 63.80 | -36.20 | 224 | 17.0 | -39.14 | -7.65 | -40.96 | 185 |
-| 45 | EMA 20/50 cross · 1h | trend | 62.81 | -37.19 | 150 | 9.3 | -35.20 | -9.22 | -35.93 | 116 |
-| 46 | Triple EMA stack · 1h | trend | 61.96 | -38.04 | 197 | 14.7 | -33.85 | -7.49 | -35.25 | 139 |
-| 47 | Hold BTC | benchmark | 61.67 | -38.33 | 6 | 0.0 | -43.68 | -5.20 | -52.55 | 1 |
-| 48 | Heikin-Ashi · 1h | trend | 61.38 | -38.62 | 647 | 24.3 | -41.95 | -7.10 | -44.94 | 608 |
-| 49 | ROC + volume · 1h | momentum | 61.37 | -38.63 | 521 | 27.8 | -33.04 | -5.59 | -34.89 | 308 |
-| 50 | Stochastic reversion · 1h | reversion | 59.96 | -40.04 | 489 | 36.8 | -41.69 | -4.48 | -42.33 | 445 |
-| 51 | EMA 9/21 cross · 1h | trend | 59.13 | -40.87 | 345 | 13.3 | -36.59 | -7.10 | -40.56 | 292 |
-| 52 | MACD cross · 1h | trend | 54.95 | -45.05 | 560 | 22.1 | -52.07 | -8.13 | -56.76 | 490 |
-| 53 | MFI reversion · 1h | reversion | 52.96 | -47.04 | 625 | 31.8 | -47.03 | -6.35 | -49.00 | 203 |
-| 54 | Candlestick reversal · 1h ⛔ | reversion | 50.96 | -49.04 | 604 | 25.7 | -57.87 | -9.27 | -59.00 | 709 |
-| 55 | Williams %R · 1h ⛔ | reversion | 50.67 | -49.33 | 518 | 37.1 | -59.67 | -9.65 | -60.39 | 603 |
-| 56 | VWAP momentum ⛔ | momentum | 50.61 | -49.39 | 716 | 8.7 | -98.89 | -35.26 | -98.95 | 5350 |
-| 57 | EMA 20/50 cross ⛔ | trend | 50.58 | -49.42 | 644 | 20.0 | -82.29 | -27.37 | -83.00 | 1364 |
-| 58 | Triple EMA stack ⛔ | trend | 50.49 | -49.51 | 666 | 15.5 | -92.92 | -39.01 | -93.05 | 2332 |
-| 59 | Supertrend ⛔ | trend | 50.43 | -49.57 | 642 | 19.5 | -90.50 | -25.67 | -90.78 | 1876 |
-| 60 | RSI momentum ⛔ | momentum | 50.40 | -49.60 | 658 | 16.7 | -88.95 | -28.31 | -89.18 | 2194 |
-| 61 | Trend pullback ⛔ | trend | 50.40 | -49.60 | 637 | 14.1 | -84.58 | -22.53 | -84.80 | 1801 |
-| 62 | EMA 9/21 cross ⛔ | trend | 50.39 | -49.61 | 736 | 15.9 | -97.77 | -39.76 | -97.83 | 3349 |
-| 63 | OBV trend ⛔ | momentum | 50.37 | -49.63 | 760 | 14.6 | -95.72 | -40.26 | -95.78 | 3247 |
-| 64 | Consensus ⛔ | meta | 50.34 | -49.66 | 619 | 9.9 | -92.29 | -32.66 | -92.38 | 2167 |
-| 65 | Ichimoku ⛔ | trend | 50.30 | -49.70 | 572 | 11.4 | -78.21 | -27.39 | -78.22 | 1494 |
-| 66 | Candlestick reversal ⛔ | reversion | 50.30 | -49.70 | 807 | 14.9 | -99.75 | -52.55 | -99.75 | 6297 |
-| 67 | Donchian 20/10 ⛔ | breakout | 50.25 | -49.75 | 739 | 17.2 | -92.09 | -31.03 | -92.15 | 2462 |
-| 68 | Connors RSI(2) ⛔ | reversion | 50.25 | -49.75 | 752 | 20.2 | -93.27 | -31.26 | -93.27 | 3016 |
-| 69 | MACD cross ⛔ | trend | 50.17 | -49.83 | 660 | 12.9 | -99.78 | -55.22 | -99.78 | 5981 |
-| 70 | MACD zero-line ⛔ | trend | 50.15 | -49.85 | 682 | 14.8 | -92.27 | -36.25 | -92.32 | 2164 |
-| 71 | Three white soldiers ⛔ | momentum | 50.14 | -49.86 | 639 | 14.2 | -49.06 | -17.87 | -49.53 | 651 |
-| 72 | ROC + volume ⛔ | momentum | 50.11 | -49.89 | 880 | 21.7 | -79.06 | -21.36 | -79.21 | 1699 |
-| 73 | VWAP momentum · 1h ⛔ | momentum | 50.11 | -49.89 | 1243 | 23.1 | -58.24 | -10.46 | -60.76 | 1152 |
-| 74 | Parabolic SAR ⛔ | trend | 50.11 | -49.89 | 673 | 14.4 | -96.70 | -44.43 | -96.73 | 3115 |
-| 75 | Agent (ML meta-label) ⛔ | meta | 50.06 | -49.94 | 2210 | 25.3 | -33.81 | -4.38 | -36.32 | 237 |
-| 76 | CCI reversion · 1h ⛔ | reversion | 50.05 | -49.95 | 528 | 38.4 | -51.31 | -7.96 | -52.61 | 509 |
+| 39 | Supertrend · 1h | trend | 67.88 | -32.12 | 247 | 21.1 | -35.14 | -5.88 | -37.52 | 212 |
+| 40 | Bollinger breakout · 1h | breakout | 67.64 | -32.36 | 237 | 24.9 | -30.00 | -6.94 | -33.43 | 189 |
+| 41 | OBV trend · 1h | momentum | 64.45 | -35.55 | 374 | 19.3 | -34.80 | -7.80 | -36.45 | 189 |
+| 42 | Donchian 20/10 · 1h | breakout | 64.41 | -35.59 | 210 | 18.6 | -34.68 | -6.48 | -38.10 | 184 |
+| 43 | MACD zero-line · 1h | trend | 64.00 | -36.00 | 226 | 21.2 | -32.37 | -7.48 | -34.51 | 186 |
+| 44 | RSI momentum · 1h | momentum | 63.80 | -36.20 | 224 | 17.0 | -39.08 | -7.62 | -40.96 | 185 |
+| 45 | EMA 20/50 cross · 1h | trend | 62.83 | -37.17 | 150 | 9.3 | -35.15 | -9.19 | -35.93 | 116 |
+| 46 | Triple EMA stack · 1h | trend | 61.98 | -38.02 | 197 | 14.7 | -33.76 | -7.45 | -35.25 | 139 |
+| 47 | Hold BTC | benchmark | 61.69 | -38.31 | 6 | 0.0 | -43.72 | -5.21 | -52.55 | 1 |
+| 48 | Heikin-Ashi · 1h | trend | 61.52 | -38.48 | 647 | 24.3 | -41.81 | -7.05 | -44.94 | 608 |
+| 49 | ROC + volume · 1h | momentum | 61.43 | -38.57 | 521 | 27.8 | -32.97 | -5.57 | -34.89 | 308 |
+| 50 | Stochastic reversion · 1h | reversion | 59.96 | -40.04 | 489 | 36.8 | -41.33 | -4.43 | -42.13 | 443 |
+| 51 | EMA 9/21 cross · 1h | trend | 59.13 | -40.87 | 345 | 13.3 | -36.52 | -7.07 | -40.56 | 292 |
+| 52 | MACD cross · 1h | trend | 55.08 | -44.92 | 560 | 22.1 | -51.80 | -8.06 | -56.61 | 490 |
+| 53 | MFI reversion · 1h | reversion | 52.96 | -47.04 | 625 | 31.8 | -47.13 | -6.37 | -49.10 | 203 |
+| 54 | Candlestick reversal · 1h ⛔ | reversion | 50.96 | -49.04 | 604 | 25.7 | -57.19 | -9.15 | -58.34 | 706 |
+| 55 | Williams %R · 1h ⛔ | reversion | 50.67 | -49.33 | 518 | 37.1 | -59.63 | -9.65 | -60.36 | 601 |
+| 56 | VWAP momentum ⛔ | momentum | 50.61 | -49.39 | 716 | 8.7 | -98.88 | -35.11 | -98.95 | 5347 |
+| 57 | EMA 20/50 cross ⛔ | trend | 50.58 | -49.42 | 644 | 20.0 | -82.20 | -27.11 | -82.97 | 1363 |
+| 58 | Triple EMA stack ⛔ | trend | 50.49 | -49.51 | 666 | 15.5 | -92.89 | -38.78 | -93.04 | 2330 |
+| 59 | Supertrend ⛔ | trend | 50.43 | -49.57 | 642 | 19.5 | -90.40 | -25.48 | -90.72 | 1871 |
+| 60 | RSI momentum ⛔ | momentum | 50.40 | -49.60 | 658 | 16.7 | -88.92 | -28.21 | -89.18 | 2194 |
+| 61 | Trend pullback ⛔ | trend | 50.40 | -49.60 | 637 | 14.1 | -84.57 | -22.52 | -84.80 | 1801 |
+| 62 | EMA 9/21 cross ⛔ | trend | 50.39 | -49.61 | 736 | 15.9 | -97.76 | -39.62 | -97.83 | 3347 |
+| 63 | OBV trend ⛔ | momentum | 50.37 | -49.63 | 760 | 14.6 | -95.69 | -40.12 | -95.75 | 3245 |
+| 64 | Consensus ⛔ | meta | 50.34 | -49.66 | 619 | 9.9 | -92.21 | -32.34 | -92.32 | 2162 |
+| 65 | Ichimoku ⛔ | trend | 50.30 | -49.70 | 572 | 11.4 | -78.22 | -27.42 | -78.28 | 1495 |
+| 66 | Candlestick reversal ⛔ | reversion | 50.30 | -49.70 | 807 | 14.9 | -99.75 | -52.64 | -99.75 | 6299 |
+| 67 | Donchian 20/10 ⛔ | breakout | 50.25 | -49.75 | 739 | 17.2 | -92.08 | -30.97 | -92.16 | 2462 |
+| 68 | Connors RSI(2) ⛔ | reversion | 50.25 | -49.75 | 752 | 20.2 | -93.27 | -31.25 | -93.28 | 3016 |
+| 69 | MACD cross ⛔ | trend | 50.17 | -49.83 | 660 | 12.9 | -99.77 | -54.99 | -99.78 | 5979 |
+| 70 | MACD zero-line ⛔ | trend | 50.15 | -49.85 | 682 | 14.8 | -92.29 | -36.30 | -92.34 | 2165 |
+| 71 | Three white soldiers ⛔ | momentum | 50.14 | -49.86 | 639 | 14.2 | -49.07 | -17.88 | -49.58 | 652 |
+| 72 | ROC + volume ⛔ | momentum | 50.11 | -49.89 | 880 | 21.7 | -79.06 | -21.35 | -79.23 | 1700 |
+| 73 | VWAP momentum · 1h ⛔ | momentum | 50.11 | -49.89 | 1243 | 23.1 | -58.17 | -10.43 | -60.76 | 1152 |
+| 74 | Parabolic SAR ⛔ | trend | 50.11 | -49.89 | 673 | 14.4 | -96.68 | -44.12 | -96.72 | 3112 |
+| 75 | Agent (ML meta-label) ⛔ | meta | 50.06 | -49.94 | 2210 | 25.3 | -28.32 | -3.52 | -31.06 | 237 |
+| 76 | CCI reversion · 1h ⛔ | reversion | 50.05 | -49.95 | 528 | 38.4 | -51.53 | -7.99 | -52.82 | 509 |
 | 77 | CCI reversion ⛔ | reversion | 50.01 | -49.99 | 719 | 16.8 | -99.22 | -50.49 | -99.24 | 5114 |
 | 78 | AI bee: Boozy ⛔ | ai | 49.97 | -50.03 | 347 | 5.8 | — | — | — | — |
-| 79 | Squeeze breakout ⛔ | breakout | 49.93 | -50.07 | 610 | 14.1 | -68.82 | -20.79 | -68.97 | 1186 |
-| 80 | Bollinger breakout ⛔ | breakout | 49.93 | -50.07 | 685 | 14.5 | -93.55 | -36.77 | -93.60 | 2647 |
+| 79 | Squeeze breakout ⛔ | breakout | 49.93 | -50.07 | 610 | 14.1 | -68.87 | -20.85 | -69.00 | 1187 |
+| 80 | Bollinger breakout ⛔ | breakout | 49.93 | -50.07 | 685 | 14.5 | -93.52 | -36.64 | -93.59 | 2646 |
 | 81 | Z-score reversion · 1h ⛔ | reversion | 49.92 | -50.08 | 247 | 32.4 | -43.43 | -4.94 | -48.94 | 287 |
-| 82 | Bollinger reversion · 1h ⛔ | reversion | 49.92 | -50.08 | 435 | 35.9 | -43.46 | -5.09 | -44.44 | 453 |
-| 83 | Keltner breakout ⛔ | breakout | 49.91 | -50.09 | 708 | 16.7 | -81.26 | -27.21 | -81.38 | 1588 |
+| 82 | Bollinger reversion · 1h ⛔ | reversion | 49.92 | -50.08 | 435 | 35.9 | -43.77 | -5.14 | -44.74 | 452 |
+| 83 | Keltner breakout ⛔ | breakout | 49.91 | -50.09 | 708 | 16.7 | -81.23 | -27.17 | -81.41 | 1588 |
 | 84 | Williams %R ⛔ | reversion | 49.91 | -50.09 | 708 | 18.9 | -99.76 | -55.28 | -99.76 | 6450 |
 | 85 | Z-score reversion ⛔ | reversion | 49.91 | -50.09 | 678 | 22.0 | -93.23 | -28.79 | -93.44 | 2532 |
-| 86 | RSI(14) reversion ⛔ | reversion | 49.88 | -50.12 | 865 | 25.9 | -86.17 | -20.32 | -86.78 | 2065 |
-| 87 | MFI reversion ⛔ | reversion | 49.87 | -50.12 | 749 | 19.8 | -92.28 | -27.48 | -92.84 | 2172 |
+| 86 | RSI(14) reversion ⛔ | reversion | 49.88 | -50.12 | 865 | 25.9 | -86.15 | -20.30 | -86.78 | 2064 |
+| 87 | MFI reversion ⛔ | reversion | 49.87 | -50.12 | 749 | 19.8 | -92.28 | -27.49 | -92.84 | 2171 |
 | 88 | Bollinger reversion ⛔ | reversion | 49.86 | -50.14 | 775 | 17.4 | -98.43 | -45.69 | -98.46 | 4077 |
-| 89 | ADX DI cross ⛔ | trend | 49.84 | -50.16 | 668 | 10.2 | -90.05 | -40.09 | -90.13 | 2221 |
-| 90 | Volume breakout ⛔ | breakout | 49.84 | -50.16 | 526 | 12.5 | -66.04 | -26.60 | -66.06 | 757 |
-| 91 | Donchian 55/20 ⛔ | breakout | 49.83 | -50.17 | 629 | 19.2 | -67.46 | -18.97 | -68.90 | 1116 |
+| 89 | ADX DI cross ⛔ | trend | 49.84 | -50.16 | 668 | 10.2 | -90.02 | -39.93 | -90.10 | 2219 |
+| 90 | Volume breakout ⛔ | breakout | 49.84 | -50.16 | 526 | 12.5 | -66.06 | -26.62 | -66.14 | 758 |
+| 91 | Donchian 55/20 ⛔ | breakout | 49.83 | -50.17 | 629 | 19.2 | -67.39 | -18.88 | -68.89 | 1116 |
 | 92 | VWAP reversion ⛔ | reversion | 49.77 | -50.23 | 825 | 24.8 | -86.73 | -17.17 | -87.98 | 1874 |
 | 93 | Stochastic reversion ⛔ | reversion | 49.77 | -50.23 | 881 | 22.8 | -98.26 | -43.49 | -98.30 | 4420 |
-| 94 | Heikin-Ashi ⛔ | trend | 49.77 | -50.23 | 605 | 8.3 | -99.91 | -84.82 | -99.91 | 8123 |
+| 94 | Heikin-Ashi ⛔ | trend | 49.77 | -50.23 | 605 | 8.3 | -99.91 | -85.62 | -99.91 | 8125 |
 | 95 | AI bee: Bizzy ⛔ | ai | 49.68 | -50.32 | 1067 | 8.9 | — | — | — | — |
-| 96 | RSI(14) reversion · 1h ⛔ | reversion | 49.47 | -50.53 | 256 | 30.1 | -48.06 | -6.41 | -53.53 | 312 |
+| 96 | RSI(14) reversion · 1h ⛔ | reversion | 49.47 | -50.53 | 256 | 30.1 | -46.89 | -6.24 | -52.49 | 304 |
 
 ## Recent trades
 
 | Time (UTC) | Sleeve | Side | Symbol | £ | P/L £ | Why |
 |---|---|---|---|---:|---:|---|
+| 2026-12-07T09:00 | Keltner breakout · 1h | buy | XRP-USD | 11.43 | — | entry signal |
+| 2026-12-07T09:00 | Keltner breakout · 1h | buy | ETH-USD | 14.81 | — | entry signal |
+| 2026-12-07T09:00 | Keltner breakout · 1h | buy | BTC-USD | 14.81 | — | entry signal |
+| 2026-12-07T09:00 | Keltner breakout · 1h | sell | DOGE-USD | 4.25 | 0.12 | rebalance down |
+| 2026-12-07T09:00 | Donchian 55/20 · 1h | buy | DOGE-USD | 4.19 | — | entry signal |
+| 2026-12-07T09:00 | Donchian 55/20 · 1h | sell | BTC-USD | 4.19 | 0.01 | rebalance down |
 | 2026-12-07T08:00 | Triple EMA stack · 1h | buy | BTC-USD | 7.02 | — | entry signal |
 | 2026-12-07T08:00 | Triple EMA stack · 1h | sell | SOL-USD | 3.49 | 0.01 | rebalance down |
 | 2026-12-07T08:00 | Triple EMA stack · 1h | sell | DOGE-USD | 3.53 | -0.00 | rebalance down |
@@ -186,15 +192,9 @@ Today: 4020 decisions in 804 calls, $0.0561 spent.
 | 2026-12-07T01:05 | Bollinger breakout · 1h | buy | DOGE-USD | 6.62 | — | rebalance up |
 | 2026-12-07T01:05 | Bollinger breakout · 1h | buy | BTC-USD | 3.36 | — | rebalance up |
 | 2026-12-07T01:05 | Bollinger breakout · 1h | sell | SOL-USD | 13.02 | 0.25 | stop-loss |
-| 2026-12-07T01:00 | ROC + volume · 1h | buy | DOGE-USD | 5.03 | — | rebalance up |
-| 2026-12-07T01:00 | ROC + volume · 1h | sell | XRP-USD | 10.06 | -0.16 | exit signal |
-| 2026-12-07T01:00 | ROC + volume · 1h | sell | SOL-USD | 10.07 | 0.22 | exit signal |
-| 2026-12-07T01:00 | ROC + volume · 1h | sell | ETH-USD | 10.13 | -0.08 | exit signal |
-| 2026-12-07T01:00 | ROC + volume · 1h | sell | BTC-USD | 10.09 | -0.12 | exit signal |
-| 2026-12-07T01:00 | MACD zero-line · 1h | buy | DOGE-USD | 5.20 | — | rebalance up |
 
 ## Data problems on the last tick
 
-- NTZ: yfinance: $NTZ: possibly delisted; no price data found  (5m 2026-10-09 08:35:05.000130+00:00 -> 2026-12-07 08:45:05.000130+00:00); yahoo: cooling down after a rate limit
+- NTZ: yfinance: $NTZ: possibly delisted; no price data found  (5m 2026-10-09 09:05:05.000140+00:00 -> 2026-12-07 09:15:05.000140+00:00); yahoo: cooling down after a rate limit
 
 Open `dashboard.html` (download it or use a raw HTML viewer) for charts.
